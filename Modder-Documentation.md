@@ -14,6 +14,7 @@ public class TestMod {
 	}
 } 
 ```
+[Source](https://github.com/TacoConKvass/RL2.ModLoader/blob/main/RL2.ModLoader/DataStructures/ModEntrypointAttribute.cs)
 
 ### CommandAttribute
 Namespace: `RL2.ModLoader`
@@ -27,6 +28,7 @@ public static void TestCommand(string[] args) {
 	// Command logic
 }
 ```
+[Source](https://github.com/TacoConKvass/RL2.ModLoader/blob/main/RL2.ModLoader/Console/CommandAttribute.cs)
 
 ### SemVersion
 Namespace: `RL2.ModLoader`
@@ -42,7 +44,8 @@ SemVersion version_BuildVersion_ReleaseType = new SemVersion(1, 0, 4, "", "10971
 
 Console.WriteLine(version_NoAdditions.CompareTo(version_ReleaseType)); // Returns -1: version_NoAdditions is a later version
 Console.WriteLine(version_BuildVersion.CompareTo(version_BuildVersion_ReleaseType)); // Returns 1: version_BuildVersion_ReleaseType is a later version (1.0.3 < 1.0.4)
-``` 
+```
+[Source](https://github.com/TacoConKvass/RL2.ModLoader/blob/main/RL2.ModLoader/DataStructures/SemVersion.cs)
 
 ### JsonExtesions.Prettify
 Namespace: `Rewired.Utils.Libraries.TinyJson`
@@ -77,6 +80,7 @@ Outputs:
 }
 */
 ```
+[Source](https://github.com/TacoConKvass/RL2.ModLoader/blob/main/RL2.ModLoader/Extensions/JsonExtensions.cs#L16)
 
 ### TextureExtensions.ConvertToReadable
 Namespace: `RL2.ModLoader`
@@ -91,6 +95,7 @@ Texture2D currentTexture = (Texture2D)renderer.material.GetTexture(id);
 Color32[] origPixels = currentTexture.GetPixels32(); // Throws an error if the texture has isReadable set to false
 Color32[] origPixels2 = currentTexture.ConvertToReadable().GetPixels32(); // Works properly
 ```
+[Source](https://github.com/TacoConKvass/RL2.ModLoader/blob/main/RL2.ModLoader/Extensions/TextureExtensions.cs#L16)
 
 ### TextureExtensions.LoadTexture
 Namespace: `RL2.ModLoader`
@@ -99,5 +104,6 @@ Description: Loads texture from path. Returns a 1x1 empty texture if file at the
 
 Example usage:
 ```csharp
-Texture2D tetxure = TextureExtension.LoadTexture("Path");
+Texture2D texture = TextureExtension.LoadTexture("Path");
 ```
+[Source](https://github.com/TacoConKvass/RL2.ModLoader/blob/main/RL2.ModLoader/Extensions/TextureExtensions.cs#L34)
