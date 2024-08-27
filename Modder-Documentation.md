@@ -2,7 +2,9 @@
 
 ### ModEntrypointAttribute
 Namespace: None, available everywhere if the project references `RL2.ModLoader.dll`
+
 Description: By placing this attribute on a type declaration, an object of this type will be created during load and treated as the mods main object. Place your initialization logic in the parameterless constructor of the type.
+
 Example usage:
 ```csharp
 [ModEntrypoint]
