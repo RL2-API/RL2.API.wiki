@@ -17,7 +17,9 @@ public class TestMod {
 
 ### CommandAttribute
 Namespace: `RL2.ModLoader`
+
 Description: By placing this atribute on a static method, that doesn't return anything, invoking this method will be possile in the console opened by pressing the backtick and typing `\commandName [arguments]`. We highly recommend prefixing your commands name with your mods name.
+
 Example usage:
 ```csharp
 [Command("TestMod:TestCommand")] // This command will be callable by typing '\TestMod:TestCommand [arguments]' in the console
@@ -28,7 +30,9 @@ public static void TestCommand(string[] args) {
 
 ### SemVersion
 Namespace: `RL2.ModLoader`
+
 Description: Represents a version number, following the [semantic versioning schema](https://semver.org/). Comparison happens via comparing first major version, minor version, patch version, release type and build veriosn in this order. If one comparison has a result, the prevailing comparisons are not made. and the result is returned.
+
 Example usage:
 ```csharp
 SemVersion version_NoAdditions = new SemVersion(1, 0, 3); // Translates to 1.0.3
@@ -42,7 +46,9 @@ Console.WriteLine(version_BuildVersion.CompareTo(version_BuildVersion_ReleaseTyp
 
 ### JsonExtesions.Prettify
 Namespace: `Rewired.Utils.Libraries.TinyJson`
+
 Description: Prettifies the provided string. Uses tabulation as indentation by default.
+
 Example usage:
 ```csharp
 string testJson = @"{'ExampleKey':'Value','ExampleArray':['entry1', 'entry2']}";
@@ -74,8 +80,11 @@ Outputs:
 
 ### TextureExtensions.ConvertToReadable
 Namespace: `RL2.ModLoader`
+
 Description: Returns a texture, which has isReadable set to false, in a readable form.
+
 **Note: This method is not very performant, so it's best to check if the texture is readable first before calling it.**
+
 Example usage:
 ```csharp
 Texture2D currentTexture = (Texture2D)renderer.material.GetTexture(id);
@@ -85,7 +94,9 @@ Color32[] origPixels2 = currentTexture.ConvertToReadable().GetPixels32(); // Wor
 
 ### TextureExtensions.LoadTexture
 Namespace: `RL2.ModLoader`
+
 Description: Loads texture from path. Returns a 1x1 empty texture if file at the path is found not found.
+
 Example usage:
 ```csharp
 Texture2D tetxure = TextureExtension.LoadTexture("Path");
