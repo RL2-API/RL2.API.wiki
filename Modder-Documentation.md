@@ -16,6 +16,44 @@ public class TestMod {
 ```
 [Source](https://github.com/TacoConKvass/RL2.ModLoader/blob/main/RL2.ModLoader/DataStructures/ModEntrypointAttribute.cs)
 
+### ModLoader.OnLoad
+Namespace: `RL2.ModLoader`
+
+Description: An event allowing you to run code after the game finishes loading and loading mods is finished.
+
+Example usage:
+```csharp
+ModLoader.OnLoad += () => {
+	// Logic here
+}
+// OR
+ModLoader.OnLoad += SomeMethod;
+
+public void SomeMethod() {
+	// Logic here
+}
+```
+[Source](https://github.com/TacoConKvass/RL2.ModLoader/blob/main/RL2.ModLoader/BuiltinEndpoints.cs#L35)
+
+### ModLoader.OnUnload
+Namespace: `RL2.ModLoader`
+
+Description: An event allowing you to run code before the game unloads all mods.
+
+Example usage:
+```csharp
+ModLoader.OnUnload += () => {
+	// Logic here
+}
+// OR
+ModLoader.OnUnload += SomeOtherMethod;
+
+public void SomeOtherMethod() {
+	// Logic here
+}
+```
+[Source](https://github.com/TacoConKvass/RL2.ModLoader/blob/main/RL2.ModLoader/BuiltinEndpoints.cs#L40)
+
 ### CommandAttribute
 Namespace: `RL2.ModLoader`
 
